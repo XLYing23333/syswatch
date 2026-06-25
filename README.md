@@ -1,7 +1,7 @@
 # SysWatch
 
 <p align="center">
-  <img src="static/favicon.svg" width="72" height="72" alt="SysWatch icon">
+  <img src="static/favicon.svg" width="112" height="112" alt="SysWatch icon">
 </p>
 
 <p align="center">
